@@ -1,6 +1,6 @@
 "use client";
 
-import { QueryErrorResetBoundary, useSuspenseQuery } from "@tanstack/react-query";
+import { QueryErrorResetBoundary, useQuery } from "@tanstack/react-query";
 import clsx from "clsx";
 import SettingsContext from "features/Settings/context";
 import { Suspense, useContext } from "react";
@@ -44,8 +44,16 @@ export default function PortfolioSummary() {
 }
 
 function Inner() {
-	const { data } = useSuspenseQuery(getStockSummaryOptions());
+	// useQuery (not useSuspenseQuery) so the static export does not fetch the API at build time.
+	const { data } = useQuery({ ...getStockSummaryOptions(), throwOnError: true });
 
+	if (!data) {
+		return (
+			<div className="center">
+				<PacmanLoader color="var(--color-text)" />
+			</div>
+		);
+	}
 	if (data.summaries.length === 0) return null;
 	const sorted = [...data.summaries].sort(
 		(a, b) => a.portfolio.localeCompare(b.portfolio) || a.symbol.localeCompare(b.symbol),
