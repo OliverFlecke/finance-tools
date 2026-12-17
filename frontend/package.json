@@ -50,7 +50,7 @@
 		"@types/file-saver": "^2.0.3",
 		"@types/jest": "^30.0.0",
 		"@types/node": "^26.6.4",
-		"@types/react": "19.3.3",
+		"@types/react": "19.3.4",
 		"@types/react-dom": "19.3.0",
 		"babel-plugin-react-compiler": "^1.0.0",
 		"cypress": "^16.1.1",
