@@ -6,7 +6,7 @@ settings:
 
 overrides:
   undici: ^8.0.0
-  workerd: 1.20261209.1
+  workerd: 1.20261214.1
 
 importers:
 
@@ -27,32 +27,32 @@ importers:
 
 packages:
 
-  '@cloudflare/workerd-darwin-64@1.20261209.1':
-    resolution: {integrity: sha512-AsGj0NQftyzQbOWQfkfI7J3LVk9hJ1ttDXikaiCMzeTPTQrrlFKPg12jbBeKZZcA4Dogzvodrv3NJcnXngf3nw==}
+  '@cloudflare/workerd-darwin-64@1.20261214.1':
+    resolution: {integrity: sha512-r7lR8Sn+VrgOr0X36XDZFejT/MLruvxraUrfH2U8Q2BgO7f3g02QgiF8BJ9LvE5NlfxP6+SooZdz1agf3lSTlw==}
     engines: {node: '>=16'}
     cpu: [x64]
     os: [darwin]
 
-  '@cloudflare/workerd-darwin-arm64@1.20261209.1':
-    resolution: {integrity: sha512-Ibe6oNbxNVbT2W26M3zdS2otFFnEXuWSJmGA60uesWQ7XvB3ZAqjsyQdQyPK+We/uIG+QM9zUVgu0UAMTuwwEA==}
+  '@cloudflare/workerd-darwin-arm64@1.20261214.1':
+    resolution: {integrity: sha512-2s7R0Snedtf0E19o5Sx+BzQvQKzJe9nZJHgCTjA9YEONCG9D1bcfNtkAhiZrVL8VocCQ4vOY5S1Gk09qvz/vAw==}
     engines: {node: '>=16'}
     cpu: [arm64]
     os: [darwin]
 
-  '@cloudflare/workerd-linux-64@1.20261209.1':
-    resolution: {integrity: sha512-P0NAc6qca2qC+JRpmr7GsMlgIROyPZ412dphvDL59kwrKZKNY2+GhelZjzGSvkHnqdfjKJK7ETa+F9/AEODd4Q==}
+  '@cloudflare/workerd-linux-64@1.20261214.1':
+    resolution: {integrity: sha512-BJTWZXv4NZ82wkXSJUbrlqwUh6H7QoKzhhV5oCMtPI88FsfDsGcUS73N8r5WSAU4tmxRBYJLiERNy/PFPqUM7Q==}
     engines: {node: '>=16'}
     cpu: [x64]
     os: [linux]
 
-  '@cloudflare/workerd-linux-arm64@1.20261209.1':
-    resolution: {integrity: sha512-go05pRswW6gf8ddRYKm2A6+yQ/7SRLPpJv/q2zm82ibUwv/yr7goTtvliHM/tc1RQ177hebOorn6UHvu3XkD0w==}
+  '@cloudflare/workerd-linux-arm64@1.20261214.1':
+    resolution: {integrity: sha512-J7Z4BzKFEeda8bUWHe18iTCGvO+9J2nEZYFVEd8v4dOsggbeZU/cqDQNlk4moDBqpIb3wAwD9AKVNGjmtgTWqQ==}
     engines: {node: '>=16'}
     cpu: [arm64]
     os: [linux]
 
-  '@cloudflare/workerd-windows-64@1.20261209.1':
-    resolution: {integrity: sha512-2LygE3x7L1qwf8Et77/XpLo6/pFwZtZ516srxxxeQQNe86m7T74PQYL7/A3TaQJDbdNHpFNPefsWBzaddPEi/w==}
+  '@cloudflare/workerd-windows-64@1.20261214.1':
+    resolution: {integrity: sha512-OFDR89GWGxepOiiX3lD//ExCwRII2ItZVHHYSqhK92gShIgA7DFITu0QtjHTtuVwMgEQoaJNUkHu2KDMiHo+TQ==}
     engines: {node: '>=16'}
     cpu: [x64]
     os: [win32]
@@ -801,8 +801,8 @@ packages:
     engines: {node: '>=20.11'}
     hasBin: true
 
-  workerd@1.20261209.1:
-    resolution: {integrity: sha512-wq8GE25XkBN+wC0aWPsFcfkAiSaCJiNVrQYnIIPFp/2vlnIu7g5YNMcrs+CJuKNYDM2izsmzmu58hUK02Fc/tQ==}
+  workerd@1.20261214.1:
+    resolution: {integrity: sha512-r3IRk2pS/BkihXHblQQRzB3XTBoK551zhhjGJ1TSxfrfY3Liqp9Hud3GJx6VsKgxvsM5zfIx/7nJQGB0naF9Zg==}
     engines: {node: '>=16'}
     hasBin: true
 
@@ -826,19 +826,19 @@ packages:
 
 snapshots:
 
-  '@cloudflare/workerd-darwin-64@1.20261209.1':
+  '@cloudflare/workerd-darwin-64@1.20261214.1':
     optional: true
 
-  '@cloudflare/workerd-darwin-arm64@1.20261209.1':
+  '@cloudflare/workerd-darwin-arm64@1.20261214.1':
     optional: true
 
-  '@cloudflare/workerd-linux-64@1.20261209.1':
+  '@cloudflare/workerd-linux-64@1.20261214.1':
     optional: true
 
-  '@cloudflare/workerd-linux-arm64@1.20261209.1':
+  '@cloudflare/workerd-linux-arm64@1.20261214.1':
     optional: true
 
-  '@cloudflare/workerd-windows-64@1.20261209.1':
+  '@cloudflare/workerd-windows-64@1.20261214.1':
     optional: true
 
   '@cspotcode/source-map-support@0.8.1':
@@ -1207,7 +1207,7 @@ snapshots:
       '@cspotcode/source-map-support': 0.8.1
       sharp: 0.35.2
       undici: 8.14.0
-      workerd: 1.20261209.1
+      workerd: 1.20261214.1
       ws: 8.21.0
       youch: 4.1.0-beta.10
     transitivePeerDependencies:
@@ -1362,13 +1362,13 @@ snapshots:
 
   why-is-node-running@3.2.1: {}
 
-  workerd@1.20261209.1:
+  workerd@1.20261214.1:
     optionalDependencies:
-      '@cloudflare/workerd-darwin-64': 1.20261209.1
-      '@cloudflare/workerd-darwin-arm64': 1.20261209.1
-      '@cloudflare/workerd-linux-64': 1.20261209.1
-      '@cloudflare/workerd-linux-arm64': 1.20261209.1
-      '@cloudflare/workerd-windows-64': 1.20261209.1
+      '@cloudflare/workerd-darwin-64': 1.20261214.1
+      '@cloudflare/workerd-darwin-arm64': 1.20261214.1
+      '@cloudflare/workerd-linux-64': 1.20261214.1
+      '@cloudflare/workerd-linux-arm64': 1.20261214.1
+      '@cloudflare/workerd-windows-64': 1.20261214.1
 
   ws@8.21.0: {}
 
