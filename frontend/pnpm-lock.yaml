@@ -60,8 +60,8 @@ importers:
         specifier: ^3.3.1
         version: 3.3.1(oidc-client-ts@3.5.0)(react@19.3.1)
       react-spinners:
-        specifier: ^0.17.1
-        version: 0.17.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^0.18.0
+        version: 0.18.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       sonner:
         specifier: ^2.0.8
         version: 2.0.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2485,8 +2485,8 @@ packages:
       oidc-client-ts: ^3.1.0
       react: '>=16.14.0'
 
-  react-spinners@0.17.1:
-    resolution: {integrity: sha512-YktwnYeMWpvior5/MCyl+gbFuIK98PLfsZ0sp92t15r4nMpWpXj77YyJiBiD2EM3Lcz1lNjpqICjt8gMGtxclw==}
+  react-spinners@0.18.0:
+    resolution: {integrity: sha512-+JYlWJCsUp+DfZTEp7WGSCYx23GY2olJpxM1WUYTAIg7p03pluOEaEgAy3pp7lMgFWiUzYctU21BvlXpjXseew==}
     peerDependencies:
       react: ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
       react-dom: ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -5376,7 +5376,7 @@ snapshots:
       oidc-client-ts: 3.5.0
       react: 19.3.1
 
-  react-spinners@0.17.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-spinners@0.18.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
