@@ -66,5 +66,5 @@ uuid = { version = "1.23.3", features = [
   "v7",
   "js",
 ], default-features = true }
-worker = { version = "0.9", features = ["http", "axum", "d1"] }
-worker-macros = { version = "0.9", features = ["http"] }
+worker = { version = "0.10", features = ["http", "axum", "d1"] }
+worker-macros = { version = "0.10", features = ["http"] }
