@@ -43,7 +43,7 @@
 		"sonner": "^2.0.8"
 	},
 	"devDependencies": {
-		"@css-modules-kit/ts-plugin": "^1.4.0",
+		"@css-modules-kit/ts-plugin": "^2.0.0",
 		"@hey-api/openapi-ts": "^0.99.0",
 		"@types/d3-array": "^3.2.2",
 		"@types/d3-scale": "^4.0.9",
